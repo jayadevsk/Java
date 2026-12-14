@@ -1,7 +1,7 @@
 
 import java.util.Arrays;
 
-public class Main {
+public class Divergent {
 
     public static int firstDiffIndex(
             byte[] primary, byte[] replica) {
