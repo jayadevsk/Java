@@ -1,7 +1,7 @@
 
 import java.util.Arrays;
 
-public class Main {
+public class Slice {
 
     public static double[] extractWindow(
             double[] samples, int start, int end) {
